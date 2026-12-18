@@ -1,0 +1,31 @@
+Data license
+============
+
+The files in data/ come from several sources and carry different terms.
+The code license (AGPL-3.0, ../LICENSE) does not apply to them.
+
+data/empirical/, data/model/, data/derived/
+    Group-level EEG-fMRI features of 72 healthy adults (Jiricek et al. 2025) and
+    reduced outputs of the model simulations in this work.
+    Copyright © 2026, Institute of Computer Science of the Czech Academy of Sciences.
+    Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0),
+    https://creativecommons.org/licenses/by/4.0/
+    The only subject-level values are data/empirical/alphaBOLD_bp.mat:SOG_bp_subjects,
+    one alpha-BOLD correlation per subject in one brain area, without any identifier.
+
+data/sc/
+    Structural connectivity and tract lengths, AAL90, from
+    Škoch A, Rehák Bučková B, Mareš J, et al. Human brain structural connectivity
+    matrices - ready for modelling. Scientific Data 9, 486 (2022).
+    Original data: OSF, https://doi.org/10.17605/osf.io/yw5vf
+    Licensed under CC BY 4.0. Cite the original publication when using them.
+
+data/t1t2/
+    T1w/T2w map interpolated from the HCP Multi-Modal Parcellation to AAL90.
+    Derived from Human Connectome Project data, see data/t1t2/NOTICE.
+    These values are NOT covered by CC BY 4.0; the HCP Open Access Data Use Terms apply.
+
+data/atlas/
+    AAL90 labels, centroids and distances: Tzourio-Mazoyer N, et al. NeuroImage 15,
+    273-289 (2002). AAL-to-Yeo-7 mapping derived from Yeo BTT, et al.
+    J Neurophysiol 106, 1125-1165 (2011). Cite the original publications.

@@ -1,0 +1,10 @@
+#!/bin/bash
+# job_eval.pbs — one array task of the follow-up GA (PBS Pro, as on MetaCentrum).
+# Submitted by run_ga_followup.m with GA_GEN, GA_DIR, GA_CODE, GA_THREADS and optionally GA_TASKMAP.
+# Set MATLAB to the MATLAB binary of the cluster.
+#PBS -l select=1:ncpus=2:mem=8gb:cpu_flag=avx2
+#PBS -l walltime=2:30:00
+#PBS -j oe
+if [ -n "$GA_TASKMAP" ]; then export GA_TASK=$(sed -n "${PBS_ARRAY_INDEX}p" "$GA_TASKMAP"); else export GA_TASK=$PBS_ARRAY_INDEX; fi
+mkdir -p "$GA_DIR/logs"
+${MATLAB:-matlab} -batch "run('$GA_CODE/eval_task.m')" > "$GA_DIR/logs/w_g${GA_GEN}_t${GA_TASK}.log" 2>&1

@@ -1,0 +1,20 @@
+# Generated results (reproducible from pipeline/)
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# MATLAB
+*.asv
+*.mex*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Scratch
+tmp/

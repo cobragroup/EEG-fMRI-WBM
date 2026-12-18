@@ -1,0 +1,5 @@
+% 20-s simulation at the fitted parameters, rng(5e7 + 1, 'twister'), C MEX model built as in model/build_mex.m
+% (the binary of the paper's sweeps). Columns: output, SHA-256 of the double values, mean, max
+rate c292c20165c167ab92724171c5d1364100ee4bc4bde5e90cb6d77b6c6a8fca3b 25.2698754030618 200.338571538815
+eeg cc814689ccdfafcb13614305b38f4e3fb60f450c4de14ba41361195eb618d91a 31.1729494347119 102.388084411621
+bold a36620c63d11550557e1e3be663e2f19dddbfb94d75d680b2ac66b40733b1d88 475.40884311757 1413.11291503906
